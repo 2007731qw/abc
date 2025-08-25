@@ -1,0 +1,413 @@
+<!文档类型html >
+< html lang="zh-CN " >
+< head >
+< meta charset="UTF-8 " >
+< meta name = " viewport " content = " width = device-width，initial-scale=1.0 " >
+<标题>生活助手-健康与安全指南</title >
+<风格>
+        /* 基础样式 */
+        * {
+边距:0；
+填充:0；
+框大小:边框-框；
+字体系列:“Helvetica新”，Arial，无衬线；
+        }
+        
+正文{
+背景色:# f5f 7 fa；
+颜色:# 333；
+行高:1.6；
+        }
+        
+。容器{
+最大宽度:1200像素；
+边距:0自动；
+填充:20px
+        }
+        
+        /* 头部样式 */
+标题{
+背景:线性梯度(135度，#6a11cb 0%，# 2575 fc 100%)；
+颜色:白色；
+            padding: 20px 0;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+box-shadow: 0 4px 12px rgba(0，0，0，0.1)；
+边距-底部:30px
+        }
+        
+标题h1 {
+字体大小:2.2雷姆；
+边距-底部:10px
+        }
+        
+标题p {
+字体大小:1.1红色；
+            opacity: 0.9;
+        }
+        
+        /* 导航样式 */
+        nav {
+            background-color: white;
+            border-radius: 12px;
+填充:20px
+            margin-bottom: 30px;
+        }
+        
+        .nav-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            list-style: none;
+            padding: 15px;
+        }
+        
+        .nav-item {
+            margin: 8px;
+        }
+        
+        .nav-item a {
+            display: block;
+            padding: 12px 25px;
+            background-color: #f0f4ff;
+            border-radius: 50px;
+            text-decoration: none;
+            color: #4a6cf7;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(74, 108, 247, 0.2);
+        }
+        
+        .nav-item a:hover, .nav-item a.active {
+            background-color: #4a6cf7;
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* 内容区域样式 */
+        .content-section {
+            display: none;
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .content-section.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .section-title {
+            color: #4a6cf7;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f4ff;
+        }
+        
+        /* 卡片样式 */
+        .card {
+            background: #f9fafc;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+            border-left: 4px solid #4a6cf7;
+        }
+        
+        .card h3 {
+            color: #4a6cf7;
+            margin-bottom: 10px;
+        }
+        
+        .card p, .card ul {
+            margin-bottom: 10px;
+        }
+        
+        .card ul {
+            padding-left: 20px;
+        }
+        
+        .card li {
+            margin-bottom: 8px;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .nav-list {
+                flex-direction: column;
+            }
+            
+            .nav-item {
+                margin: 5px 0;
+            }
+            
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+        
+        /* 页脚样式 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>生活助手</h1>
+            <p>您的健康与安全指南</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <nav>
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#medicine" class="active">感冒发烧药品</a></li>
+                <li class="nav-item"><a href="#common-sense">生活小常识</a></li>
+< Li class = " nav-item " > < a href = " # tips " >生活小窍门</a></li >
+< Li class = " nav-item "> < a href = " #食品安全" >食品安全</a></li >
+< Li class = " nav-item "> < a href = " #网络安全" >网络安全</a></li >
+</ul >
+</nav >
+        
+        <!-- 感冒发烧药品部分 -->
+< section id = " medicine " class = " content-section active " >
+< h2 class="section-title " >感冒发烧类军官训练团药品使用指南</h2 >
+            
+< div class="card " >
+< h3 >对乙酰氨基酚（扑热息痛)</h3 >
+< p><strong >适用症状:</strong >发热、轻度至中度疼痛</p >
+< p><strong >用法用量:</strong >成人每次500毫克，每日不超过2000毫克
+< p><strong >注意事项:</strong >避免与含相同成分的复方感冒药同服,肝功能不全者慎用</p >
+</div >
+            
+< div class="card " >
+< h3 >布洛芬</h3 >
+< p><strong >适用症状:</strong >发热、头痛、牙痛、肌肉痛</p >
+                <p><strong>用法用量：</strong>成人每次200-400mg，每4-6小时一次，每日不超过1200mg</p>
+                <p><strong>注意事项：</strong>饭后服用减少胃肠道刺激，胃溃疡患者禁用</p>
+                    <li>保持室内通风，每天开窗通风至少2次，每次15-30分钟</li>
+                    <li>室内湿度保持在40%-60%之间，有利于呼吸健康</li>
+                    <li>定期清洗床上用品，减少尘螨滋生</li>
+                    <li>家中常备急救包，包括创可贴、消毒用品、常用药品等</li>
+                </ul>
+            </div>
+        </section>
+            </div>
+            
+        <section id="tips" class="content-section">
+            <h2 class="section-title">日常生活小窍门</h2>
+                <ul>
+            <div class="card">
+                <h3>厨房妙招</h3>
+                <ul>
+                    <li>去除冰箱异味：放置一小碗苏打粉或几片柠檬</li>
+                    <li>快速解冻肉类：将肉类放在金属盆上，解冻速度更快</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- 生活小常识部分 -->
+        <section id="common-sense" class="content-section">
+            <h2 class="section-title">日常生活小常识</h2>
+            
+            <div class="card">
+                <h3>健康饮食</h3>
+                <ul>
+                    <li>每天保证足够的水分摄入，建议每天饮水量为1.5-2升</li>
+                    <li>多吃蔬菜水果，保证膳食纤维摄入</li>
+                    <li>控制盐分摄入，每日不超过5克</li>
+                    <li>适量摄入优质蛋白质，如鱼、禽、蛋、奶制品</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>良好作息</h3>
+                <ul>
+                    <li>成年人每晚应保证7-9小时的睡眠</li>
+                    <li>保持规律的作息时间，即使在周末也尽量保持一致</li>
+                    <li>睡前1小时避免使用电子设备，有助于提高睡眠质量</li>
+                    <li>每天进行适量的体育锻炼，如散步、慢跑、瑜伽等</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>居家环境</h3>
+                <ul>
+                    <li>保持室内通风，每天开窗通风至少2次，每次15-30分钟</li>
+                    <li>室内湿度保持在40%-60%之间，有利于呼吸健康</li>
+                    <li>定期清洗床上用品，减少尘螨滋生</li>
+                    <li>家中常备急救包，包括创可贴、消毒用品、常用药品等</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- 生活小窍门部分 -->
+        <section id="tips" class="content-section">
+            <h2 class="section-title">日常生活小窍门</h2>
+            
+            <div class="card">
+                <h3>厨房妙招</h3>
+                <ul>
+                    <li>去除冰箱异味：放置一小碗苏打粉或几片柠檬</li>
+                    <li>快速解冻肉类：将肉类放在金属盆上，解冻速度更快</li>
+                    <li清除菜板异味：用柠檬片擦拭菜板表面</li>
+                    <li>防止土豆发芽：在土豆旁边放一个苹果</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>清洁技巧</h3>
+                <ul>
+                    <li>微波炉清洁：碗中放水和柠檬片，加热5分钟，擦拭更轻松</li>
+                    <li>水垢清除：用白醋浸泡后擦拭</li>
+                    <li>衣物去渍：油渍可用洗洁精预处理，血渍用冷水浸泡</li>
+                    <li>窗户清洁：用报纸擦窗比毛巾更不留痕迹</li>
+                </ul>
+            </div>
+            
+< div class="card " >
+< h3 >收纳整理</h3 >
+                <ul>
+                    <li>利用垂直空间：使用挂钩、置物架增加储物空间</li>
+                    <li>季节衣物收纳：使用真空压缩袋节省空间</li>
+                    <li>小物件分类：使用透明收纳盒，内容一目了然</li>
+                    <li>文件管理：重要文件扫描备份，纸质文件分类存放</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- 食品安全部分 -->
+        <section id="food-safety" class="content-section">
+            <h2 class="section-title">日常食品安全注意事项</h2>
+            
+            <div class="card">
+                <h3>食品购买</h3>
+                <ul>
+                    <li>购买食品时注意查看生产日期和保质期</li>
+                    <li>选择外观正常、包装完好的食品</li>
+                    <li>生鲜食品应最后购买，尽快回家冷藏</li>
+                    <li>购买肉类时选择有检疫标志的产品</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>食品储存</h3>
+                <ul>
+                    <li>生熟食品分开存放，避免交叉污染</li>
+                    <li>冰箱冷藏室温度应保持在0-4°C，冷冻室低于-18°C</li>
+                    <li>熟食和易腐食品应及时冷藏</li>
+                    <li>按照食品包装上的储存条件保存食品</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>食品处理与烹饪</h3>
+                <ul>
+                    <li>处理生鲜食品前后要彻底洗手</li>
+                    <li>砧板、刀具生熟分开使用</li>
+                    <li>食物要彻底煮熟，特别是肉类、禽类和蛋类</li>
+                    <li>剩菜应尽快冷却后冷藏，再次食用前要彻底加热</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>外出就餐</h3>
+                <ul>
+                    <li>选择卫生条件良好的餐馆</li>
+                    <li>注意餐具是否清洁消毒</li>
+                    <li>避免食用看起来不新鲜或气味异常的食物</li>
+                    <li>打包食物应尽快冷藏，并在24小时内食用</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- 网络安全部分 -->
+        <section id="cyber-security" class="content-section">
+            <h2 class="section-title">网络安全注意事项</h2>
+            
+            <div class="card">
+                <h3>密码安全</h3>
+< ul >
+                    <li>使用强密码：组合大小写字母、数字和特殊字符</li>
+                    <li>不同网站使用不同密码</li>
+                    <li>定期更换密码</li>
+                    <li>考虑使用密码管理器管理复杂密码</li>
+                </ul>
+<!文档类型html >
+< div 班级=“卡片” >
+< h3 >居家环境</h3 >
+</style >
+</head >
+<正文>
+<标题>
+< div class="container " >
+< h1 >生活助手</h1 >
+< p >您的健康与安全指南</p >
+</div >
+</header >
+字体系列:“Helvetica新”，Arial，无衬线；
+< div 班级="集装箱" >
+<导航>
+< ul 班级="导航列表" >
+< Li 班级 = "导航项目" > < a href = " #医学" 班级 = "活动" >感冒发烧药品</a></li >
+< Li 班级 = "导航项目"> < a href = " #常识" >生活小常识</a></li >
+< Li 班级 = "导航项目" > < a href = " #提示" >生活小窍门</a></li >
+                </ul>
+            </div>
+            
+< div 班级=“卡片” >
+                <h3>移动设备安全</h3>
+填充:20便士x
+                    <li>设置手机锁屏密码或生物识别锁</li>
+                    <li>仅从官方应用商店下载应用</li>
+                    <li>谨慎授予应用权限，仅开放必要的权限</li>
+                    <li>公共Wi-Fi下避免进行敏感操作（如网银交易）</li>
+                    <li>保持操作系统和应用程序更新</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    
+<页脚>
+< div 班级="集装箱" >
+赫尔兹利切·欣维斯:该网站上的信息与我们收集的信息完全一致,不能替代专业医学或安全知识。不管是健康问题还是心理问题,你都应该努力学习的</p >
+< p>2023年生活助理-健康与安全指南</p >
+</div >
+</页脚>
+
+<脚本>
+        // 导航切换功能
+document . addevent listener(' DOMContentLoaded '，function() {
+const nav links = document . query selector all('。导航-项目a’)；
+const内容节=文档。查询选择器全部(.content-section’)；
+            
+navLinks.forEach(link => {
+link.addEventListener('click '，函数(e)
+e.preventDefault();
+                    
+// 移除所有活跃的类
+nav links . foreach(item = > item . class list . remove(' active '))；
+内容部分。foreach(section = > section。班级名单。remove(' active ')；
+                    
+/ /添加积极Class to the current click link and corrispondent content section
+这个。班级名单。添加(“活动”)；
+const targetId = this . getattribute(' href ').子串(1)；
+document . getelementbyid(targetId). class list . add(' active ')；
+                });
+            });
+        });
+</script >
+</body >
+</html >
